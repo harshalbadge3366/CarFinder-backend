@@ -1,0 +1,21 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# The frontend is already maintained in its own Git repository
+/frontend/
+
+# .NET build and IDE output
+**/bin/
+**/obj/
+**/TestResults/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# SQLite runtime files
+*.db
+*.db-shm
+*.db-wal
